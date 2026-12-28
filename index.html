@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D construction studio | smithasylumsekers CAD</title><meta name="description" content="Draw buildings, watch a site build itself and make cartoons in your browser.">
+<meta name="theme-color" content="#4d0004"><link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="cad.css"><style>#land{position:relative;min-height:calc(100vh - 42px);scroll-behavior:smooth;color:#fff;font:15px/1.6 Montserrat,"Segoe UI",system-ui,sans-serif;background:#4d0004}
+#land a{color:inherit;text-decoration:none}
+.hero{position:relative;min-height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:16px clamp(16px,3.5vw,40px) 32px;overflow:hidden;
+ background:radial-gradient(60% 70% at 62% 45%,#c4121a,transparent 70%),linear-gradient(100deg,#6d0006,#8f0a10 55%,#3f0003)}
+.hero>*{position:relative;z-index:1}
+.hero .art{position:absolute;z-index:0;right:4%;bottom:0;width:min(62%,760px);height:82%;object-fit:contain;object-position:bottom}
+#draw{fill:none;stroke:#160a1c;stroke-width:4;filter:drop-shadow(-5px 0 #2448d8aa) drop-shadow(5px 0 #ff3b4788)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#1c0305d9;border-radius:40px;padding:10px 10px 10px 22px}
+nav strong{letter-spacing:.02em}nav span{display:flex;gap:28px;font-size:14px}
+#land .pill{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#2a0306;border:1px solid #fff;border-radius:40px;padding:5px 22px 5px 5px;font:600 14px Montserrat,system-ui,sans-serif;cursor:pointer}
+.pill i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#7a0a10;color:#fff;font-style:normal}
+#land .pill.ghost{background:transparent;color:#fff}.ghost i{background:#fff;color:#2a0306}
+.role{font-weight:600;font-size:14px}
+#land h1{font-weight:500;font-size:clamp(40px,7vw,86px);line-height:1.04;margin-bottom:18px}
+.copy p{max-width:44ch}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.foot{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:24px}
+.stat{min-width:200px}.stat b{font-size:40px;font-weight:500;margin-right:12px}.stat p{border-top:1px solid #ffffff55;padding-top:10px;font-size:17px}
+section{padding:56px clamp(16px,6vw,80px);background:#1c0305}section h2{background:none;border:0;padding:0;font-size:28px;font-weight:500;margin-bottom:18px}
+#land #work button{display:grid;grid-template-columns:minmax(90px,1fr) 2fr auto;gap:14px;width:100%;text-align:left;align-items:baseline;background:none;border:0;border-bottom:1px solid #ffffff33;border-radius:0;padding:18px 4px;font:inherit}
+#work h3{font-size:22px;font-weight:500}
+@media(max-width:700px){nav span{order:3;width:100%;justify-content:center;gap:18px}nav{border-radius:22px}.hero .art{opacity:.35;width:100%;right:0}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+article{border:1px solid #ffffff2e;border-radius:14px;padding:24px}article h3{font-size:21px;font-weight:500}article p{margin:8px 0 18px;color:#e9c9cc}
+section ol{padding-left:20px;font-size:17px}section li{padding:5px 0}section p{max-width:65ch}
+details{border-bottom:1px solid #ffffff33;padding:14px 0}summary{cursor:pointer;font-weight:600}
+.end{padding:24px clamp(16px,6vw,80px);background:#110203;color:#c9a9ac;font-size:13px}
+.foot .copy{flex:1 1 100%;max-width:100%}
+.tag{display:inline-block;border:1px solid #7fe0ff;color:#7fe0ff;border-radius:3px;padding:3px 12px;font-weight:700;font-size:clamp(15px,2vw,22px);margin-bottom:18px}
+#land h1.mark{position:relative;display:inline-block;max-width:100%;font-weight:700;font-size:clamp(27px,6.6vw,92px);padding:12px 16px;margin:0;border:1px dashed #7fe0ff}
+.mark span{background:linear-gradient(90deg,#fff 40%,#7fe0ff 50%,#fff 60%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:scan 2.4s ease-out 1}
+.mark em{font-style:normal;background:#fff;color:#7a0a10;border-radius:6px;padding:0 .18em;white-space:nowrap}
+.mark u{position:absolute;width:11px;height:11px;background:#fff;border:2px solid #1aa7d8}
+.mark u:nth-of-type(1){left:-6px;top:-6px}.mark u:nth-of-type(2){right:-6px;top:-6px}.mark u:nth-of-type(3){left:-6px;bottom:-6px}.mark u:nth-of-type(4){right:-6px;bottom:-6px}
+.dim{display:flex;align-items:center;gap:12px;margin:16px 0 14px;color:#cdefff;font-weight:600}
+.dim::before,.dim::after{content:"";height:11px;border:solid #7fe0ff;border-width:0 1px;background:linear-gradient(#7fe0ff,#7fe0ff) center/100% 1px no-repeat;flex:1}
+.hero>#xh,.hero>#xv{position:absolute;z-index:0;background:#7fe0ff44;pointer-events:none}#xh{left:0;right:0;top:40%;height:1px}#xv{top:0;bottom:0;left:70%;width:1px}
+.hero>#xy{position:absolute;right:14px;top:96px;color:#7fe0ff;font:12px ui-monospace,monospace;pointer-events:none}
+@keyframes scan{from{background-position:100% 0}to{background-position:0 0}}
+@media(prefers-reduced-motion:reduce){.mark span{animation:none}}
+.hero{min-height:calc(100vh - 42px)}#land .end{display:none}#land .stat{display:block}#land .hero .art{opacity:.3}</style></head><body class="page">
+<script>if(['#auto','#manual','#Compound','#Towers','#Vehicles','#Maps'].includes(location.hash))location.replace({'#auto':'watch.html','#manual':'draw.html','#Compound':'compound.html','#Towers':'towers.html','#Vehicles':'vehicles.html','#Maps':'city.html'}[location.hash])</script>
+<div id="land">
+<div class="hero" id="top"><div id="xh"></div><div id="xv"></div><output id="xy">X 0 Y 0</output>
+ <svg id="draw" class="art" viewBox="60 0 920 252" role="img" aria-label="Elevation drawing of three towers, a gate and a car">
+  <path d="M90 250V70h90v180M90 90h90M90 115h90M90 140h90M90 165h90M90 190h90M90 215h90M135 70V30
+   M250 250V20h80v230M250 45q40 14 80 0M250 80q40 -14 80 0M250 115q40 14 80 0M250 150q40 -14 80 0M250 185q40 14 80 0M250 220q40 -14 80 0
+   M400 250v-60h100v60M392 190v-60h100v60M408 130V75h100v55M560 250v-70h14v70M700 250v-70h14v70M550 180h174
+   M770 232h16a20 20 0 0 1 40 0h80a20 20 0 0 1 40 0h20v-20l-48-8-38-28h-60l-28 30-22 6z"/>
+  <circle cx="806" cy="232" r="14"/><circle cx="926" cy="232" r="14"/></svg>
+ <img class="art" src="hero.png" alt="" onload="document.getElementById('draw').style.display='none'" onerror="this.remove()">
+ <div class="role">3D construction studio<br>Browser-based CAD simulator</div>
+ <div class="foot">
+  <div class="copy"><div class="tag">3D CAD platform</div>
+   <h1 class="mark"><span>smithasylumsekers</span> <em>CAD</em><u></u><u></u><u></u><u></u></h1>
+   <div class="dim">Design. Assemble. Build in 3D.</div>
+   <p>Watch towers, vehicles and streets go up part by part, or take an empty plot and design your own.</p>
+   <div class="cta"><a class="pill" href="draw.html"><i>↗</i>Start drawing</a><a class="pill ghost" href="watch.html"><i>↗</i>Watch it build</a><a class="pill ghost" href="studio.html"><i>↗</i>Make a cartoon</a></div></div>
+  <div class="stat"><b>20</b>vehicle types<p>Every part placed.<br>Nothing appears by magic.</p></div>
+ </div>
+</div>
+<div class="end">© 2026 smithasylumsekers CAD</div>
+</div>
+<main><div class="sheet">SHEET 01: HOME</div><h1 style="font-size:36px">Draw it. Watch it rise. Tell its story.</h1><p class="lead">Start anywhere.</p><div class="grid"><a class="card" href="draw.html"><svg viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M20 85H180M45 85V45L100 15L155 45V85M85 85V60H115V85M58 52H75V68H58ZM125 52H142V68H125Z"/></svg><h2>Draw</h2><p>A CAD-style drawing board that rises into 3D.</p></a><a class="card" href="watch.html"><svg viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M15 90H185M35 90V35H65V90M35 48H65M35 61H65M35 74H65M85 90V10H115V90M85 25H115M85 40H115M85 55H115M85 70H115M135 90V45H165V90M135 60H165M135 75H165"/></svg><h2>Watch</h2><p>A site builds itself in one hour.</p></a><a class="card" href="studio.html"><svg viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M100 18a11 11 0 1 0 .1 0M112 20q22 8 8 30M100 40V68L86 92M100 68L114 92M100 46L80 62M100 46L124 40L128 28"/></svg><h2>Animate</h2><p>Characters, voice and physics.</p></a><a class="card" href="making.html"><svg viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M100 18a11 11 0 1 0 .1 0M112 20q22 8 8 30M100 40V68L86 92M100 68L114 92M100 46L80 62M100 46L124 40L128 28"/></svg><h2>Making a character</h2><p>Eight steps from sketch to motion.</p></a></div></main>
+<footer>© 2026 smithasylumsekers CAD</footer>
+<script>addEventListener('load',()=>land.addEventListener('pointermove',e=>{const r=top_.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;if(y>r.height)return;xv.style.left=x+'px';xh.style.top=y+'px';xy.textContent=`X ${x|0}  Y ${y|0}`}));const top_=document.getElementById('top')</script>
+<script src="nav.js"></script>
+</body></html>

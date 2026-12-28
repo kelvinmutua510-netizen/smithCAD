@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animation studio | smithasylumsekers CAD</title><meta name="description" content="Make cartoons with your own voice and simple physics.">
+<meta name="theme-color" content="#4d0004"><link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="cad.css"><style>#tracks{height:132px;flex:none;overflow:auto;background:#161b22}.track{display:flex;height:26px;border-bottom:1px solid var(--line)}.track>span{width:74px;flex:none;padding:3px 6px;overflow:hidden}.track>div{flex:1;position:relative;cursor:text}.track button{position:absolute;top:2px;bottom:2px;padding:0 4px;overflow:hidden;white-space:nowrap;font-size:11px;text-align:left;background:#37516e}.track button.on{background:var(--sel)}.cmd input[type=range]{min-width:80px}</style></head><body class="app">
+<div class="work"><aside class="palette" id="side">
+<h3>Cartoon</h3><div class="in"><label>Starter <select id="starter"><option value="">Open…</option></select></label><label>Scene <select id="scene"></select></label><label>Length s <input id="dur" type="number" step="0.5" value="30"></label><button id="newFilm">New empty cartoon</button></div>
+<h3>Characters</h3><div class="in"><div id="cast" style="display:flex;flex-direction:column;gap:3px"></div><label>Type <select id="kind"></select></label><button id="addActor">Add character</button><button id="delActor">Remove character</button></div>
+<h3>Clip</h3><div class="in"><label>Action <select id="cAct"></select></label><label>Start s <input id="cStart" type="number" step="0.5" value="0"></label><label>Lasts s <input id="cDur" type="number" step="0.5" value="3"></label><label>Go to: right <input id="cX" type="number" step="0.5" value="0"></label><label>Go to: near <input id="cZ" type="number" step="0.5" value="0"></label><textarea id="cSay" rows="2" placeholder="Words to say"></textarea>
+<button id="addClip">Add at current time</button><button id="setClip">Apply changes</button><button id="copyClip">Duplicate</button><button id="delClip">Delete clip</button></div>
+<h3>Voice and sound</h3><div class="in"><button id="mic">● Record voice</button><label>Upload <input id="upload" type="file" accept="audio/*"></label><label>Computer voice (preview) <input type="checkbox" id="tts"></label>
+<label>Background <select id="sound"><option value="none">None</option><option value="music">Music</option><option value="hammer">Hammering</option><option value="birds">Birds</option></select></label></div></aside>
+<div class="stage" id="stage" style="display:flex;align-items:center;justify-content:center"><canvas id="out" width="1280" height="720" style="max-width:100%;max-height:100%"></canvas></div></div>
+<div class="cmd"><button id="rewind">⏮</button><button id="play">▶ Play</button><input type="range" id="time" min="0" step="0.1" aria-label="Time"><span id="clock"></span><button id="camKey">Add camera point</button><button id="export">Save video</button><button class="wide" id="bPanel">Panel</button></div>
+<div class="cmd">Physics:<input id="prompt" placeholder="jump, push left, trip, strong wind, moon gravity, rain, drop 5 balls" aria-label="Physics prompt"><button id="send">Send</button></div>
+<div class="cmd"><span id="note" aria-live="polite">Press Play. Drag the picture to turn the camera.</span></div>
+<div id="tracks"></div><div id="hidden" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js" crossorigin="anonymous"></script>
+<script src="nav.js"></script>
+<script src="core3d.js"></script>
+<script src="models.js"></script>
+<script src="char.js"></script>
+<script src="studio.js"></script>
+</body></html>

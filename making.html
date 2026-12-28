@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Making a character | smithasylumsekers CAD</title><meta name="description" content="See how a cartoon character is made, step by step.">
+<meta name="theme-color" content="#4d0004"><link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="cad.css"></head><body class="app">
+<div class="work"><aside class="palette" id="side"><h3>Steps</h3><div class="in" id="steps"></div></aside>
+<div class="stage" id="stage"><div class="badge" style="font-size:14px;max-width:min(380px,80%)"><b id="title"></b><br><span id="text" style="color:#fff"></span></div></div></div>
+<div style="height:5px;background:var(--line);flex:none"><div id="bar" style="height:100%;background:var(--cy);width:0"></div></div>
+<div class="cmd"><button id="play">Pause</button><span>2-minute guided replay. Drag to turn her.</span><button class="wide" onclick="side.classList.toggle('open')">Steps</button></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js" crossorigin="anonymous"></script>
+<script src="nav.js"></script>
+<script src="core3d.js"></script>
+<script src="models.js"></script>
+<script src="char.js"></script>
+<script src="making.js"></script>
+</body></html>

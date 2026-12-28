@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One-hour build | smithasylumsekers CAD</title><meta name="description" content="One-hour build builds itself in 3D.">
+<meta name="theme-color" content="#4d0004"><link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="cad.css"></head><body class="app" data-project="all">
+<div class="work">
+<aside class="palette" id="side"><h3>Chapters</h3><div class="in" id="chapters"></div>
+<h3>View</h3><div class="in"><button id="xray">X-ray</button><button id="night">Day / night</button><label>Explain commands <input type="checkbox" id="teachOn" checked></label></div>
+<h3>Yours</h3><div class="in"><button id="take">Take over: edit the plan</button><button id="shot">Save picture</button><button id="cert">Certificate</button><button id="reset">Start again</button></div></aside>
+<div class="stage" id="stage"><div class="badge" id="info"></div><svg id="cur" hidden viewBox="0 0 20 28" style="position:absolute;width:20px;pointer-events:none"><path d="M1 1v21l5-5 4 10 4-2-4-9h8z" fill="#fff" stroke="#000"/></svg></div></div>
+<div class="cmd"><button id="go">Start</button><button data-s="1" class="on">1×</button><button data-s="10">10×</button><button data-s="60">60×</button><input type="range" id="time" min="0" step="1" aria-label="Time machine"><button class="wide" onclick="side.classList.toggle('open')">Panel</button></div>
+<div class="cmd"><span id="command">Command:</span><span id="teach" style="color:var(--cy);margin-left:auto"></span></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js" crossorigin="anonymous"></script>
+<script src="nav.js"></script>
+<script src="core3d.js"></script>
+<script src="models.js"></script>
+<script src="world.js"></script>
+<script src="watch.js"></script>
+</body></html>
